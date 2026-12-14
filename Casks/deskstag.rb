@@ -1,6 +1,6 @@
 cask "deskstag" do
-  version "1.0.8"
-  sha256 "3dec4fadc853dcf92986813037ffcadb50a5e127156761ef82949a5d1b138b4b"
+  version "1.0.9"
+  sha256 "8ecb657b5e984a0726a660317c0bb2ef221558f6142ce434d28f584ac6bd4f4c"
 
   url "https://deskstag.com/DeskStag-#{version}.dmg"
   name "DeskStag"
